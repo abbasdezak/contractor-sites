@@ -1,0 +1,505 @@
+{
+  "retrieved": "2026-10-30",
+  "pages": {
+    "welcome": {
+      "url": "https://bubblesbearstobooks.com/",
+      "factual_summary": [
+        "Childcare, preschool and early-learning services; social interaction, language/literacy and creative-thinking focus.",
+        "Client describes experienced, skilled staff and a safe, secure, family-friendly environment.",
+        "Three established locations are listed, alongside contradictory Cranberry opening announcements.",
+        "General email: info@bubblesbearstobooks.com. Published weekday hours: 6:30 AM–6:00 PM."
+      ]
+    },
+    "canonsburg": {
+      "url": "https://bubblesbearstobooks.com/canonsburg/",
+      "factual_summary": [
+        "Original center on Route 19 at 2500 Washington Road, Canonsburg, PA 15317; phone 724-746-3994.",
+        "Client reports an expansion in 2015, electronic check-in, secure classrooms, active play spaces and guest WiFi."
+      ]
+    },
+    "southpointe": {
+      "url": "https://bubblesbearstobooks.com/southpointe/",
+      "factual_summary": [
+        "657 Morganza Road, Canonsburg, PA 15317. Home/contact number 724-338-4769; footer number 724-916-4549.",
+        "Six weeks through school age; weekday hours 6:30 AM–6:00 PM.",
+        "Client describes spacious classrooms, indoor play, electronic check-in and open communication with educators."
+      ]
+    },
+    "imperial": {
+      "url": "https://bubblesbearstobooks.com/imperial/",
+      "factual_summary": [
+        "520 Penn Lincoln Drive, Imperial, PA. Homepage heading/legacy page and directories use ZIP 15126; one address line says 15317.",
+        "Home/footer number 724-218-1867; contact-page number 724-916-4549. Director: impdirector@bubblesbearstobooks.com.",
+        "Infancy through school age; weekday hours 6:30 AM–6:00 PM.",
+        "Client describes bright rooms, secure indoor/outdoor play and an open-door parent-observation policy."
+      ]
+    },
+    "cranberry": {
+      "url": "https://bubblesbearstobooks.com/cranberry/",
+      "factual_summary": [
+        "223 Commerce Park Drive, Cranberry Township, PA 16066.",
+        "Homepage describes the center as coming soon; location page describes it as open and also refers to a future opening.",
+        "Client lists infant, toddler and Pre-K tracks and 6:30 AM–6:00 PM weekday hours; operating status requires clarification."
+      ]
+    },
+    "guidelines-faqs": {
+      "url": "https://bubblesbearstobooks.com/guidelines-faqs/",
+      "factual_summary": [
+        "Infants begin at six weeks and remain in infant ratio until 12 months; young toddlers 12–23 months; older toddlers 24 months–3 years; preschool 3–4 years.",
+        "Tours precede enrollment and may include staff introductions, questions, handbook review and paperwork.",
+        "A three-day weekly minimum, monthly schedules and director approval for added days are described.",
+        "Published fees: $150 one-time non-refundable registration per family; two weeks of service at registration; optional Southpointe lunch $5/day. The same page says tuition and registration fees vary by location.",
+        "Brightwheel is used for family communication.",
+        "Families provide bedding, extra clothing, applicable lunch and milk; center-provided items include diapers, wipes and snacks.",
+        "Parents accompany children into/out of the building, turn vehicles off, use sidewalks and do not leave children unattended in vehicles.",
+        "Staff mandated reporting, health-record requests and discussions of before/after-school care or transportation are described.",
+        "CCIS-client scheduling is mentioned; current Child Care Works/Pre-K Counts participation is not specified."
+      ]
+    },
+    "contact-us": {
+      "url": "https://bubblesbearstobooks.com/contact-us/",
+      "factual_summary": [
+        "A contact form requests family contact information and a message.",
+        "info@bubblesbearstobooks.com and center telephone numbers are provided; the center/number assignments conflict with footers."
+      ]
+    },
+    "home": {
+      "url": "https://bubblesbearstobooks.com/home/",
+      "factual_summary": [
+        "The footer Home route contains a default WordPress sample page rather than a complete client page."
+      ]
+    }
+  },
+  "media_catalog": [
+    {
+      "id": 1135,
+      "title": "Southpointe 2",
+      "url": "https://bubblesbearstobooks.com/wp-content/uploads/2026/08/Southpointe-2.webp",
+      "mime_type": "image/webp",
+      "alt_text": ""
+    },
+    {
+      "id": 1134,
+      "title": "Southpointe 1",
+      "url": "https://bubblesbearstobooks.com/wp-content/uploads/2026/08/Southpointe-1.webp",
+      "mime_type": "image/webp",
+      "alt_text": ""
+    },
+    {
+      "id": 1131,
+      "title": "",
+      "url": "https://bubblesbearstobooks.com/wp-content/uploads/2026/08/can-front2.webp",
+      "mime_type": "image/webp",
+      "alt_text": ""
+    },
+    {
+      "id": 1115,
+      "title": "1",
+      "url": "https://bubblesbearstobooks.com/wp-content/uploads/2026/08/1-1.webp",
+      "mime_type": "image/webp",
+      "alt_text": ""
+    },
+    {
+      "id": 1112,
+      "title": "4047",
+      "url": "https://bubblesbearstobooks.com/wp-content/uploads/2026/08/4047.webp",
+      "mime_type": "image/webp",
+      "alt_text": ""
+    },
+    {
+      "id": 1107,
+      "title": "anncarter-coming-soon-1568623_1280 (1)",
+      "url": "https://bubblesbearstobooks.com/wp-content/uploads/2026/08/anncarter-coming-soon-1568623_1280-1.webp",
+      "mime_type": "image/webp",
+      "alt_text": ""
+    },
+    {
+      "id": 1082,
+      "title": "Can-Front.jpg",
+      "url": "https://bubblesbearstobooks.com/wp-content/uploads/2026/08/Can-Front.jpg.webp",
+      "mime_type": "image/webp",
+      "alt_text": ""
+    },
+    {
+      "id": 1068,
+      "title": "SP daycare",
+      "url": "https://bubblesbearstobooks.com/wp-content/uploads/2026/08/SP-daycare.webp",
+      "mime_type": "image/webp",
+      "alt_text": ""
+    },
+    {
+      "id": 1026,
+      "title": "Canonsburg-Front",
+      "url": "https://bubblesbearstobooks.com/wp-content/uploads/2026/08/Canonsburg-Front.webp",
+      "mime_type": "image/webp",
+      "alt_text": ""
+    },
+    {
+      "id": 1002,
+      "title": "IMP-Front",
+      "url": "https://bubblesbearstobooks.com/wp-content/uploads/2026/08/IMP-Front.webp",
+      "mime_type": "image/webp",
+      "alt_text": ""
+    },
+    {
+      "id": 1000,
+      "title": "SP- front",
+      "url": "https://bubblesbearstobooks.com/wp-content/uploads/2026/08/SP-front.webp",
+      "mime_type": "image/webp",
+      "alt_text": ""
+    },
+    {
+      "id": 993,
+      "title": "20260810_112849",
+      "url": "https://bubblesbearstobooks.com/wp-content/uploads/2026/08/20260810_112849.webp",
+      "mime_type": "image/webp",
+      "alt_text": ""
+    },
+    {
+      "id": 991,
+      "title": "20260810_112752",
+      "url": "https://bubblesbearstobooks.com/wp-content/uploads/2026/08/20260810_112752.webp",
+      "mime_type": "image/webp",
+      "alt_text": ""
+    },
+    {
+      "id": 990,
+      "title": "20260810_112230",
+      "url": "https://bubblesbearstobooks.com/wp-content/uploads/2026/08/20260810_112230.webp",
+      "mime_type": "image/webp",
+      "alt_text": ""
+    },
+    {
+      "id": 989,
+      "title": "20260810_112312",
+      "url": "https://bubblesbearstobooks.com/wp-content/uploads/2026/08/20260810_112312.webp",
+      "mime_type": "image/webp",
+      "alt_text": ""
+    },
+    {
+      "id": 988,
+      "title": "103955",
+      "url": "https://bubblesbearstobooks.com/wp-content/uploads/2026/08/103955.webp",
+      "mime_type": "image/webp",
+      "alt_text": ""
+    },
+    {
+      "id": 987,
+      "title": "103954",
+      "url": "https://bubblesbearstobooks.com/wp-content/uploads/2026/08/103954.webp",
+      "mime_type": "image/webp",
+      "alt_text": ""
+    },
+    {
+      "id": 986,
+      "title": "102461",
+      "url": "https://bubblesbearstobooks.com/wp-content/uploads/2026/08/102461.webp",
+      "mime_type": "image/webp",
+      "alt_text": ""
+    },
+    {
+      "id": 980,
+      "title": "IMG_7895",
+      "url": "https://bubblesbearstobooks.com/wp-content/uploads/2026/08/IMG_7895-scaled.webp",
+      "mime_type": "image/webp",
+      "alt_text": ""
+    },
+    {
+      "id": 978,
+      "title": "SPExt",
+      "url": "https://bubblesbearstobooks.com/wp-content/uploads/2026/08/SPExt-scaled.webp",
+      "mime_type": "image/webp",
+      "alt_text": ""
+    },
+    {
+      "id": 977,
+      "title": "9",
+      "url": "https://bubblesbearstobooks.com/wp-content/uploads/2026/08/9.webp",
+      "mime_type": "image/webp",
+      "alt_text": ""
+    },
+    {
+      "id": 976,
+      "title": "5",
+      "url": "https://bubblesbearstobooks.com/wp-content/uploads/2026/08/5-scaled.webp",
+      "mime_type": "image/webp",
+      "alt_text": ""
+    },
+    {
+      "id": 975,
+      "title": "3",
+      "url": "https://bubblesbearstobooks.com/wp-content/uploads/2026/08/3-scaled.webp",
+      "mime_type": "image/webp",
+      "alt_text": ""
+    },
+    {
+      "id": 974,
+      "title": "2",
+      "url": "https://bubblesbearstobooks.com/wp-content/uploads/2026/08/2-scaled.webp",
+      "mime_type": "image/webp",
+      "alt_text": ""
+    },
+    {
+      "id": 973,
+      "title": "1",
+      "url": "https://bubblesbearstobooks.com/wp-content/uploads/2026/08/1-scaled.webp",
+      "mime_type": "image/webp",
+      "alt_text": ""
+    },
+    {
+      "id": 969,
+      "title": "20260806_114047",
+      "url": "https://bubblesbearstobooks.com/wp-content/uploads/2026/08/20260806_114047.webp",
+      "mime_type": "image/webp",
+      "alt_text": ""
+    },
+    {
+      "id": 965,
+      "title": "20260806_110930",
+      "url": "https://bubblesbearstobooks.com/wp-content/uploads/2026/08/20260806_110930-scaled.webp",
+      "mime_type": "image/webp",
+      "alt_text": ""
+    },
+    {
+      "id": 964,
+      "title": "20260806_113701",
+      "url": "https://bubblesbearstobooks.com/wp-content/uploads/2026/08/20260806_113701.webp",
+      "mime_type": "image/webp",
+      "alt_text": ""
+    },
+    {
+      "id": 963,
+      "title": "20260806_113545",
+      "url": "https://bubblesbearstobooks.com/wp-content/uploads/2026/08/20260806_113545.webp",
+      "mime_type": "image/webp",
+      "alt_text": ""
+    },
+    {
+      "id": 948,
+      "title": "20260806_113839",
+      "url": "https://bubblesbearstobooks.com/wp-content/uploads/2026/08/20260806_113839.webp",
+      "mime_type": "image/webp",
+      "alt_text": ""
+    },
+    {
+      "id": 946,
+      "title": "20260806_113636",
+      "url": "https://bubblesbearstobooks.com/wp-content/uploads/2026/08/20260806_113636.webp",
+      "mime_type": "image/webp",
+      "alt_text": ""
+    },
+    {
+      "id": 901,
+      "title": "753170022_1896358545050774_607486589768491838_n (1)",
+      "url": "https://bubblesbearstobooks.com/wp-content/uploads/2026/07/753170022_1896358545050774_607486589768491838_n-1.webp",
+      "mime_type": "image/webp",
+      "alt_text": ""
+    },
+    {
+      "id": 897,
+      "title": "746171128_1888710975815531_1411954551512250180_n",
+      "url": "https://bubblesbearstobooks.com/wp-content/uploads/2026/07/746171128_1888710975815531_1411954551512250180_n.webp",
+      "mime_type": "image/webp",
+      "alt_text": ""
+    },
+    {
+      "id": 896,
+      "title": "748631701_1888718912481404_7441785720527064904_n",
+      "url": "https://bubblesbearstobooks.com/wp-content/uploads/2026/07/748631701_1888718912481404_7441785720527064904_n.webp",
+      "mime_type": "image/webp",
+      "alt_text": ""
+    },
+    {
+      "id": 894,
+      "title": "753164101_1896359171717378_220419107393683574_n",
+      "url": "https://bubblesbearstobooks.com/wp-content/uploads/2026/07/753164101_1896359171717378_220419107393683574_n.webp",
+      "mime_type": "image/webp",
+      "alt_text": ""
+    },
+    {
+      "id": 893,
+      "title": "758677129_1901160524570576_7800145132169503763_n",
+      "url": "https://bubblesbearstobooks.com/wp-content/uploads/2026/07/758677129_1901160524570576_7800145132169503763_n.webp",
+      "mime_type": "image/webp",
+      "alt_text": ""
+    },
+    {
+      "id": 890,
+      "title": "758427234_1900847404601888_3579210476085907491_n",
+      "url": "https://bubblesbearstobooks.com/wp-content/uploads/2026/07/758427234_1900847404601888_3579210476085907491_n.webp",
+      "mime_type": "image/webp",
+      "alt_text": ""
+    },
+    {
+      "id": 889,
+      "title": "758750865_1901159151237380_5357221081716580248_n",
+      "url": "https://bubblesbearstobooks.com/wp-content/uploads/2026/07/758750865_1901159151237380_5357221081716580248_n.webp",
+      "mime_type": "image/webp",
+      "alt_text": ""
+    },
+    {
+      "id": 888,
+      "title": "758706878_1901160304570598_4965346932846256170_n",
+      "url": "https://bubblesbearstobooks.com/wp-content/uploads/2026/07/758706878_1901160304570598_4965346932846256170_n.webp",
+      "mime_type": "image/webp",
+      "alt_text": ""
+    },
+    {
+      "id": 864,
+      "title": "prices2023",
+      "url": "https://bubblesbearstobooks.com/wp-content/uploads/2026/07/prices2023.webp",
+      "mime_type": "image/webp",
+      "alt_text": ""
+    },
+    {
+      "id": 838,
+      "title": "pexels-kseniachernaya-8535183",
+      "url": "https://bubblesbearstobooks.com/wp-content/uploads/2026/07/pexels-kseniachernaya-8535183.webp",
+      "mime_type": "image/webp",
+      "alt_text": ""
+    },
+    {
+      "id": 830,
+      "title": "2151241991",
+      "url": "https://bubblesbearstobooks.com/wp-content/uploads/2026/07/2151241991.webp",
+      "mime_type": "image/webp",
+      "alt_text": ""
+    },
+    {
+      "id": 784,
+      "title": "",
+      "url": "https://bubblesbearstobooks.com/wp-content/uploads/2026/02/video-bg.png",
+      "mime_type": "image/png",
+      "alt_text": ""
+    },
+    {
+      "id": 775,
+      "title": "",
+      "url": "https://bubblesbearstobooks.com/wp-content/uploads/2026/02/video-fallback-image.jpg",
+      "mime_type": "image/jpeg",
+      "alt_text": ""
+    },
+    {
+      "id": 767,
+      "title": "",
+      "url": "https://bubblesbearstobooks.com/wp-content/uploads/2026/02/bg.png",
+      "mime_type": "image/png",
+      "alt_text": ""
+    },
+    {
+      "id": 758,
+      "title": "",
+      "url": "https://bubblesbearstobooks.com/wp-content/uploads/2026/02/imgi_9_bbb-front.jpg",
+      "mime_type": "image/jpeg",
+      "alt_text": ""
+    },
+    {
+      "id": 757,
+      "title": "",
+      "url": "https://bubblesbearstobooks.com/wp-content/uploads/2026/02/imgi_3_SPExt.jpg",
+      "mime_type": "image/jpeg",
+      "alt_text": ""
+    },
+    {
+      "id": 756,
+      "title": "",
+      "url": "https://bubblesbearstobooks.com/wp-content/uploads/2026/02/imgi_2_Canonsburg-278.jpg",
+      "mime_type": "image/jpeg",
+      "alt_text": ""
+    },
+    {
+      "id": 735,
+      "title": "",
+      "url": "https://bubblesbearstobooks.com/wp-content/uploads/2026/02/about.jpg",
+      "mime_type": "image/jpeg",
+      "alt_text": ""
+    },
+    {
+      "id": 734,
+      "title": "",
+      "url": "https://bubblesbearstobooks.com/wp-content/uploads/2026/02/2149355248-1.jpg",
+      "mime_type": "image/jpeg",
+      "alt_text": ""
+    },
+    {
+      "id": 720,
+      "title": "",
+      "url": "https://bubblesbearstobooks.com/wp-content/uploads/2026/02/banner.jpg",
+      "mime_type": "image/jpeg",
+      "alt_text": ""
+    },
+    {
+      "id": 713,
+      "title": "",
+      "url": "https://bubblesbearstobooks.com/wp-content/uploads/2026/02/banner-image.jpg",
+      "mime_type": "image/jpeg",
+      "alt_text": ""
+    },
+    {
+      "id": 710,
+      "title": "",
+      "url": "https://bubblesbearstobooks.com/wp-content/uploads/2026/02/light-logo.png",
+      "mime_type": "image/png",
+      "alt_text": ""
+    },
+    {
+      "id": 708,
+      "title": "",
+      "url": "https://bubblesbearstobooks.com/wp-content/uploads/2026/02/footer_logo.png",
+      "mime_type": "image/png",
+      "alt_text": ""
+    },
+    {
+      "id": 677,
+      "title": "",
+      "url": "https://bubblesbearstobooks.com/wp-content/uploads/2026/02/imgi_1_BBB-5.png",
+      "mime_type": "image/png",
+      "alt_text": ""
+    },
+    {
+      "id": 477,
+      "title": "call",
+      "url": "https://bubblesbearstobooks.com/wp-content/uploads/2026/02/call.png",
+      "mime_type": "image/png",
+      "alt_text": ""
+    },
+    {
+      "id": 476,
+      "title": "email",
+      "url": "https://bubblesbearstobooks.com/wp-content/uploads/2026/02/email.png",
+      "mime_type": "image/png",
+      "alt_text": ""
+    },
+    {
+      "id": 20,
+      "title": "favicon",
+      "url": "https://bubblesbearstobooks.com/wp-content/uploads/2026/02/favicon.png",
+      "mime_type": "image/png",
+      "alt_text": ""
+    },
+    {
+      "id": 19,
+      "title": "Bubble Bears to Books",
+      "url": "https://bubblesbearstobooks.com/wp-content/uploads/2026/02/imgi_1_BBB-5.jpg",
+      "mime_type": "image/jpeg",
+      "alt_text": ""
+    }
+  ],
+  "downloaded_assets": {
+    "logo.png": "https://bubblesbearstobooks.com/wp-content/uploads/2026/02/imgi_1_BBB-5.png",
+    "southpointe-exterior.webp": "https://bubblesbearstobooks.com/wp-content/uploads/2026/08/SP-front.webp",
+    "imperial-exterior.webp": "https://bubblesbearstobooks.com/wp-content/uploads/2026/08/IMP-Front.webp",
+    "canonsburg-exterior.webp": "https://bubblesbearstobooks.com/wp-content/uploads/2026/08/can-front2.webp",
+    "southpointe-1.webp": "https://bubblesbearstobooks.com/wp-content/uploads/2026/08/Southpointe-1.webp",
+    "southpointe-2.webp": "https://bubblesbearstobooks.com/wp-content/uploads/2026/08/Southpointe-2.webp",
+    "imperial-1.webp": "https://bubblesbearstobooks.com/wp-content/uploads/2026/08/20260806_113636.webp",
+    "imperial-2.webp": "https://bubblesbearstobooks.com/wp-content/uploads/2026/08/20260806_114047.webp",
+    "canonsburg-1.webp": "https://bubblesbearstobooks.com/wp-content/uploads/2026/08/102461.webp",
+    "canonsburg-2.webp": "https://bubblesbearstobooks.com/wp-content/uploads/2026/08/4047.webp",
+    "logo.jpg": "https://bubblesbearstobooks.com/wp-content/uploads/2026/02/imgi_1_BBB-5.jpg",
+    "imperial-infant-room.webp": "https://bubblesbearstobooks.com/wp-content/uploads/2026/08/20260806_113839.webp",
+    "canonsburg-playground.webp": "https://bubblesbearstobooks.com/wp-content/uploads/2026/08/20260810_112230.webp",
+    "southpointe-playroom.webp": "https://bubblesbearstobooks.com/wp-content/uploads/2026/08/SP-daycare.webp"
+  },
+  "content_note": "Verbatim factual names, contact fields, numeric details and image URLs are retained in the research record. Longer narrative passages are summarized rather than redistributed in full."
+}

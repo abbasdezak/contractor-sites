@@ -1,0 +1,43 @@
+{
+  "researched_at": "2026-10-30",
+  "locations": {
+    "southpointe": {
+      "address": "657 Morganza Road, Canonsburg, PA 15317",
+      "published_hours": "Monday-Friday 6:30 AM-6:00 PM; Saturday-Sunday closed",
+      "phone_conflict": ["724-338-4769", "724-916-4549"],
+      "capacity_conflict": [
+        {"value": 113, "license": "CER-00236581", "source": "https://winnie.com/place/bubbles-bears-to-books-canonsburg", "licensing_data_retrieved": "2026-03-24"},
+        {"value": 118, "license": "CER-00185841", "source": "https://childcarecenter.us/provider_detail/christinas_bubbles_bears_to_books_inc_canonsburg_pa"}
+      ],
+      "listings": [
+        {"platform": "Winnie", "url": "https://winnie.com/place/bubbles-bears-to-books-canonsburg", "reviews": "No parent reviews displayed."},
+        {"platform": "Care.com", "url": "https://www.care.com/b/l/bubbles-bears-to-books-southpointe/canonsburg-pa", "reviews": "No review text or aggregate rating displayed in accessible retrieval."},
+        {"platform": "Superpages", "url": "https://www.superpages.com/canonsburg-pa/bpp/bubbles-bears-to-books-453190870", "rating": 5.0, "review_count": 1, "review": {"author": "anonymous", "date": "2011-01-27", "rating": 5.0, "exact_excerpt": "personal attention, genuine care and concern", "summary": "Reviewer praises staff care and the environment.", "full_text_omitted": true}},
+        {"platform": "Yellow Pages", "url": "https://www.yellowpages.com/canonsburg-pa/mip/bubbles-bears-to-books-453190870", "reviews": "Accessible listing says be first to review; differs from Superpages display."}
+      ],
+      "google_business_profile": {"url": null, "status": "No specific profile or review directly verified."},
+      "facebook": {"url": null, "status": "No specific page or review directly verified."},
+      "yelp": {"url": null, "status": "Search access blocked by robots.txt; no specific listing or review verified."}
+    },
+    "imperial": {
+      "address": "520 Penn Lincoln Drive, Imperial, PA 15126",
+      "published_hours": "Monday-Friday 6:30 AM-6:00 PM; Saturday-Sunday closed",
+      "phone_conflict": ["724-218-1867", "724-916-4549"],
+      "listings": [
+        {"platform": "Winnie", "url": "https://winnie.com/place/bubbles-bears-to-books-imperial-3", "capacity": 108, "license": "CER-00245048", "licensing_data_retrieved": "2026-03-24", "reviews": "No parent reviews displayed."},
+        {"platform": "Care.com", "url": "https://www.care.com/b/l/bubbles-bears-to-books-imperial/imperial-pa", "rating": 5.0, "review_count": 1, "reviews": "Review text, author and date were not exposed in accessible retrieval."}
+      ],
+      "google_business_profile": {"url": "https://maps.app.goo.gl/46XQ65wNSwnkiLoL6", "provenance": "Linked from operator Imperial location page as campus directions.", "status": "Google Maps redirect inaccessible; profile details and reviews not independently verified."},
+      "facebook": {"url": null, "status": "No specific page or review directly verified."},
+      "yelp": {"url": null, "status": "Search access blocked by robots.txt; no specific listing or review verified."}
+    }
+  },
+  "conflicts_and_limits": [
+    "Imperial homepage heading gives 15126 while address text gives 15317; Winnie, Care.com and old operator Imperial page show 15126.",
+    "Verify preferred telephone numbers with operator; operator homepage, location footers and contact page conflict.",
+    "Southpointe capacity and license number differ between directory sources; verify current records with Pennsylvania DHS.",
+    "Hours agree across accessible operator location pages and Care.com but should be confirmed with each center.",
+    "Full review text omitted for copyright. Do not infer Google reviews or ratings from third-party mirrors."
+  ],
+  "operator_sources": ["https://bubblesbearstobooks.com/", "https://bubblesbearstobooks.com/southpointe/", "https://bubblesbearstobooks.com/imperial/", "https://bubblesbearstobooks.com/contact-us/", "https://bubblesbearstobooks.com/imperial.html"]
+}

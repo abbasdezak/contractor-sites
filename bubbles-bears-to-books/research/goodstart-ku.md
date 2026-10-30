@@ -1,0 +1,62 @@
+# Goodstart and KU: parent-journey teardown
+
+Research snapshot: 30 October 2026. The observations below come from live desktop browser views and accessible page structures, supplemented by official page text. Mobile layout and reduced-motion behavior were not directly tested; do not treat predictions about them as observations. Australian prices and policy illustrate interaction design, not US childcare pricing or eligibility. Do not reuse competitor copy, logos, or photographs.
+
+## Actionable takeaways for Bubbles Bears to Books
+
+1. Put the real next step in the header and first screen: **Schedule a tour**, with phone as a reassuring secondary route. Place actual location, hours, ages, and current availability close to it if confirmed. Goodstart Cheltenham does this, before asking visitors to read its story.
+2. Replace a national-scale center finder with a compact location/hours block for a single site. KU makes age fit a front-door choice; three clear age/program cards can answer the same question faster than a large directory.
+3. Follow the rhythm of a helpful visit: welcome and philosophy → age programs and what a day feels like → environment and inclusions → director/teachers → concrete trust evidence → family voice → tour and enrollment steps. KU’s center page lets people jump to these sections, and Goodstart repeats the tour action near local content.
+4. Present fees only when verified. Show the period, age, hours and inclusions alongside the amount; if prices or availability are unknown, invite a transparent conversation rather than inventing them. Clearly label any estimate and disclose assumptions.
+5. Use a spacious, playful editorial style: large human-centered photographs, one welcoming display face, highly legible body text, a restrained warm palette and purposeful rounded forms. A single repeated accent shape can make the brand distinctive without clutter. Keep buttons plain and substantial.
+6. Give enrollment a short, reassuring sequence: tour → ask questions and discuss openings/tuition → application/waitlist if applicable → orientation/first day. Only promise a waitlist or process that the business actually supports. Make phone/email alternatives usable.
+
+## Goodstart homepage — observed
+
+Source: https://www.goodstart.org.au/
+
+- Utility strip puts safeguarding information at the very top; desktop header combines logo, phone, strong Book a tour and Enquire now buttons, then a compact main nav: services, center finder, careers, parent articles, about, search. Skip links are present.
+- The hero splits an oversize, heavyweight heading and location search on the left from a large image/video panel showing educators and children at play on the right. Light warm-gray background, bright cyan, orange accents, charcoal text, rounded corners and generous whitespace communicate energy without visual noise. A cookie banner obscured the bottom of the first viewport on the observed visit.
+- Below the hero: subsidy estimator invitation; “new to” quick links grouped around services, age-specific learning, fees, FAQs and safety; featured news; parent story/video; mission and values; careers; parenting articles; full enrollment enquiry form; footer/contact. Form asks for area, child birth date (with add-child), parent names, phone, email, message and privacy consent. This is a sizeable ask at the end of the page, not a necessary pattern for a small site.
+- Typography is a rounded, very heavy sans display and a plain sans for body. Photography is large and activity-led rather than decorative clip art. The center carousel exposed a pause control; no broad motion/accessibility audit was performed. The homepage states its images feature child actors, a reminder that photo authenticity and permissions should be clear.
+
+## Goodstart Cheltenham — observed
+
+Source: https://www.goodstart.org.au/find-a-centre/all-centres/vic/cheltenham
+
+- Breadcrumb → local title → specific vacancy statement → local promise, address, hours and age groups → Book a tour / Enquire now → gallery. This is high-value practical information before the longer copy.
+- Then welcome and benefits (team tenure, teachers, indoor/outdoor spaces, inclusions), video, expanded center description, accordions for philosophy, key educator, kindergarten, flexible fees/hours, family relationship and booking/enrollment, testimonials and repeated enrollment action. Named director and bio make care personal.
+- Fees and inclusions follow, then center contact/map, session times, parking and transit, nearby alternatives, repeated quick links and footer. This is rich but long; a smaller center can use concise sections instead.
+- Its fee control shows selectable 60%, 70%, 80%, 90% subsidy percentages and a resulting daily out-of-pocket figure beside each age price. On the observed 80% selection, nursery/toddler was $181.88/day full fee and $66.44/day estimated gap; kindergarten $172.89/day and $57.45/day. Site states a 10-hour session, 2–4 day booking for quoted fees, with estimates based on a 3-day booking and the stated 72-hour entitlement. Prices effective 6 July 2026, estimate rate caption says January 2026: these dates and assumptions matter.
+- Inclusions are scannable icons/list (food, nappies, qualified educators, etc.) with expandable details. Do not infer that these inclusions apply to our client.
+
+## KU homepage — observed
+
+Source: https://www.ku.com.au/
+
+- White horizontal header with logo, audience/task navigation (About us, What we do, For families, For teachers & educators, Careers), search, language and prominent Find a KU Service. This explicitly separates parents’ route from educator/career material while keeping finder accessible.
+- Hero is a bright royal-blue full-width field, large white sans heading and concise copy, wide white CTA, and moving childcare footage masked by a large rounded, distinctive geometric shape. Slide position bars indicate a carousel; a separate slide promotes staff recognition. Motion and carousel are visible, but I did not verify controls or reduced-motion behavior. For our site, a still photo is a defensible default if motion cannot be controlled accessibly.
+- Next comes location finder with suburb/postcode or current location; age/need cards (infants, toddlers, preschool, allied health); about section and organization-scale statistics; service card carousel; why choose KU and another finder; educator resources and jobs; acknowledgment and footer. The repeated finder is useful for a large network; a single-site center needs an address and direct tour CTA instead.
+- Visual language combines vivid primary blue, green/red/yellow branding, crisp white, dark neutral body text, bold friendly sans headings, generous blank space, rounded image frames and playful custom cutouts. Photography shows actual spaces, children and educator interactions. On the observed desktop center page, the centered green title and wide shallow rounded photograph lead into three columns for contents, contact and overview.
+
+## KU Ultimo center — observed
+
+Source: https://www.ku.com.au/childcare-centres/sydney/ultimo
+
+- Center name and wide photograph lead into contents anchors: overview, about, features, gallery, director, fees, testimonials and Google reviews. Apply now opens an external waitlist; Enquire now offers contact. The page shows address, directions, phone, hours and age bands alongside the overview.
+- Program/approach and independently assessed quality precede a scannable feature icon grid (meals, nappies, outdoor play, qualified staff and more), gallery of real moments, named director and qualifications, fee detail, organizational quality claims, testimonials/reviews, nearby services and footer.
+- Fees are explicit by age and session length. In 2026, full and shorter day infant/toddler fees were $193.80 and $166.20; preschool $189 and $162, respectively. The page distinguishes full fee from potential subsidy and explains extra NSW fee relief. These are observations, not a recommendation for US prices.
+- KU’s documented parent path is research → shortlist → book a service tour → free waitlist → invitation/enrollment → orientation and first day. It says families receive confirmation and account-setup emails after submitting the waitlist. Source: https://www.ku.com.au/for-families/how-to-get-started-at-ku . This resolves uncertainty about what follows an application. Do not claim our business has a free waitlist or account unless verified.
+
+## Estimator behavior and policy: observed vs. independently verified
+
+- Goodstart estimator: https://www.goodstart.org.au/find-a-centre/subsidy-estimator/calculator . It shows three stages: Your details, Your child, Summary. First stage asks location, whether child is Aboriginal or Torres Strait Islander, whether to estimate based on income or enter known CCS, combined annual pre-tax family income, and fortnightly recognized activity of the parent with less activity (0–48 or 49+ hours). Help and FAQ accordions sit near the form; a family-services phone number is visible. It calls the result a guide, not a guarantee, states it uses July 2026 rates and selected-center fees, and excludes government withholding from total family cost.
+- **Limit:** The browser’s location field did not return a selectable suburb, and the site required selection before continuing. I did not observe the child-step fields or summary output firsthand. Do not invent them. Goodstart’s overview says the estimator gives a family out-of-pocket estimate: https://www.goodstart.org.au/find-a-centre/subsidy-estimator .
+- KU’s calculator page https://www.ku.com.au/for-families/ccs-calculator explains the subsidy and sends families to the official Starting Blocks calculator, rather than displaying a proprietary calculator. Its page still describes older activity-test levels; government guidance supersedes that text. From 5 January 2026 eligible families receive at least 72 subsidized hours per fortnight; the prior activity test was replaced. https://www.servicesaustralia.gov.au/hours-subsidised-child-care-for-child-care-subsidy?context=41186 and https://www.servicesaustralia.gov.au/recognised-participation-and-activity-test-for-child-care-subsidy?context=41186 .
+- Official formula ingredients: subsidy percentage applies to the **lesser** of hourly fee and hourly rate cap, multiplied by eligible subsidized hours; parent gap is charged session fees less subsidy. Actual payments have additional eligibility, hours, withholding, and reconciliation rules. For children below school age, the published centre-based cap is $15.19/hour, updated July 2026. https://www.servicesaustralia.gov.au/type-child-care-you-use-can-affect-child-care-subsidy?context=41186 .
+- Illustrative check, not a benefit calculation: Goodstart’s $181.88 / 10 hours = $18.188 hourly. Using published $15.19 cap × 10 hours × 80% gives $121.52 subsidy before withholding and a $60.36 gap. The live center-page figure was $66.44, a $6.08 difference. Its note explicitly says January 2026 rates and assumptions; we cannot infer the implementation or reconcile that difference without its exact historical cap and calculation details. Do not represent the page figure as current-policy validated.
+- Government says standard income rate is 90% up to $88,520, falls one percentage point per $5,000 above that and reaches 0% at $538,520; higher rates may apply to additional young children. Five percent is generally withheld. https://www.servicesaustralia.gov.au/your-income-can-affect-child-care-subsidy?context=41186 . US rules are different; do not build this calculator for Bubbles without verified local program and exact rules.
+
+## Award and interpretation
+
+KU reports that the site, launched December 2024, received a **Silver 2025 w3 Award** for human-centric design in the nonprofit category, and that family focus groups and educator feedback informed its design: https://www.ku.com.au/ku-stories/news/ku-childrens-services-website-wins-international-w3-award-for-digital-excellence . KU’s own footer links to its award gallery: https://www.w3award.com/winners/gallery/?event=1092&search=g%20squared&id=358602 . The claim is first-party corroborated by the site’s award link; the award jury’s specific reasoning was not independently inspected. Our inference: the practical strength is audience-based navigation plus age/location finding and the unusually explicit center, fee, and enrollment information, not the decorative cutout alone.

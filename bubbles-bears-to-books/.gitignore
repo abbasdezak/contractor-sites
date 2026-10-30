@@ -1,0 +1,21 @@
+node_modules/
+.next/
+out/
+.env*
+!.env.example
+.wrangler/
+*.tsbuildinfo
+playwright-report/
+test-results/
+
+# Reproducible intermediate reports; keep scores, findings and final JPEG captures.
+qa/screenshots/*.png
+qa/lighthouse-mobile.html
+qa/lighthouse-mobile.json
+qa/lighthouse-desktop.html
+qa/lighthouse-desktop.json
+
+next-env.d.ts
+
+.next-dev/
+.next-build-checkpoint-*/

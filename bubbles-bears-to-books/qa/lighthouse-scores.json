@@ -1,0 +1,17 @@
+{
+  "scope": "Local static export on a temporary loopback HTTP fixture with gzip; Lighthouse simulated throttling. Cloudflare hosting is not measured.",
+  "scores": {
+    "mobile": {
+      "performance": 95,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100
+    },
+    "desktop": {
+      "performance": 100,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100
+    }
+  }
+}

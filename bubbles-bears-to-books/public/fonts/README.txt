@@ -1,0 +1,1 @@
+The font files are site/Latin subsets derived from DM Sans and Fraunces. Internal subset family names are BubblesSans and BubblesStory. Original copyright and license notices are retained in the adjacent SIL Open Font License files. The CSS aliases preserve the selected typography.

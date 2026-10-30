@@ -1,0 +1,43 @@
+[
+  {
+    "id": "largest-contentful-paint",
+    "title": "Largest Contentful Paint",
+    "score": 0.78,
+    "description": "3.0 s"
+  },
+  {
+    "id": "max-potential-fid",
+    "title": "Max Potential First Input Delay",
+    "score": 0.9,
+    "description": "130 ms"
+  },
+  {
+    "id": "interactive",
+    "title": "Time to Interactive",
+    "score": 0.96,
+    "description": "3.0 s"
+  },
+  {
+    "id": "unused-javascript",
+    "title": "Reduce unused JavaScript",
+    "score": 0,
+    "description": "Est savings of 55 KiB"
+  },
+  {
+    "id": "legacy-javascript-insight",
+    "title": "Legacy JavaScript",
+    "score": 0,
+    "description": "Est savings of 14 KiB"
+  },
+  {
+    "id": "network-dependency-tree-insight",
+    "title": "Network dependency tree",
+    "score": 0
+  },
+  {
+    "id": "render-blocking-insight",
+    "title": "Render-blocking requests",
+    "score": 0,
+    "description": "Est savings of 150 ms"
+  }
+]

@@ -1,0 +1,591 @@
+{
+  "baseUrl": "http://127.0.0.1:42081",
+  "startedAt": "2026-10-30T15:30:03.705Z",
+  "checks": [
+    {
+      "name": "home-390: page response",
+      "ok": true,
+      "status": 200
+    },
+    {
+      "name": "home-390: no horizontal overflow",
+      "ok": true,
+      "viewport": 390,
+      "scrollWidth": 390,
+      "offenders": [
+        {
+          "tag": "DIV",
+          "className": "cta-bear"
+        },
+        {
+          "tag": "svg",
+          "className": "[object SVGAnimatedString]"
+        },
+        {
+          "tag": "circle",
+          "className": "[object SVGAnimatedString]"
+        },
+        {
+          "tag": "path",
+          "className": "[object SVGAnimatedString]"
+        },
+        {
+          "tag": "ellipse",
+          "className": "[object SVGAnimatedString]"
+        }
+      ]
+    },
+    {
+      "name": "home-390: axe serious/critical",
+      "ok": true,
+      "violations": []
+    },
+    {
+      "name": "mobile navigation: opens",
+      "ok": true
+    },
+    {
+      "name": "mobile navigation: escape closes",
+      "ok": true
+    },
+    {
+      "name": "location-390: page response",
+      "ok": true,
+      "status": 200
+    },
+    {
+      "name": "location-390: no horizontal overflow",
+      "ok": true,
+      "viewport": 390,
+      "scrollWidth": 390,
+      "offenders": [
+        {
+          "tag": "DIV",
+          "className": "cta-bear"
+        },
+        {
+          "tag": "svg",
+          "className": "[object SVGAnimatedString]"
+        },
+        {
+          "tag": "circle",
+          "className": "[object SVGAnimatedString]"
+        },
+        {
+          "tag": "path",
+          "className": "[object SVGAnimatedString]"
+        },
+        {
+          "tag": "ellipse",
+          "className": "[object SVGAnimatedString]"
+        }
+      ]
+    },
+    {
+      "name": "location-390: axe serious/critical",
+      "ok": true,
+      "violations": []
+    },
+    {
+      "name": "program-390: page response",
+      "ok": true,
+      "status": 200
+    },
+    {
+      "name": "program-390: no horizontal overflow",
+      "ok": true,
+      "viewport": 390,
+      "scrollWidth": 390,
+      "offenders": [
+        {
+          "tag": "DIV",
+          "className": "cta-bear"
+        },
+        {
+          "tag": "svg",
+          "className": "[object SVGAnimatedString]"
+        },
+        {
+          "tag": "circle",
+          "className": "[object SVGAnimatedString]"
+        },
+        {
+          "tag": "path",
+          "className": "[object SVGAnimatedString]"
+        },
+        {
+          "tag": "ellipse",
+          "className": "[object SVGAnimatedString]"
+        }
+      ]
+    },
+    {
+      "name": "program-390: axe serious/critical",
+      "ok": true,
+      "violations": []
+    },
+    {
+      "name": "tour-390: page response",
+      "ok": true,
+      "status": 200
+    },
+    {
+      "name": "tour-390: no horizontal overflow",
+      "ok": true,
+      "viewport": 390,
+      "scrollWidth": 390,
+      "offenders": [
+        {
+          "tag": "SPAN",
+          "className": "page-hero-ring"
+        }
+      ]
+    },
+    {
+      "name": "tour-390: axe serious/critical",
+      "ok": true,
+      "violations": []
+    },
+    {
+      "name": "tour-step2-390: visible",
+      "ok": true
+    },
+    {
+      "name": "tour-step2-390: no horizontal overflow",
+      "ok": true,
+      "viewport": 390,
+      "scrollWidth": 390,
+      "offenders": [
+        {
+          "tag": "SPAN",
+          "className": "page-hero-ring"
+        }
+      ]
+    },
+    {
+      "name": "tour-step2-390: axe serious/critical",
+      "ok": true,
+      "violations": []
+    },
+    {
+      "name": "tour-fallback-390: prepared state visible",
+      "ok": true
+    },
+    {
+      "name": "tour-fallback-390: email link",
+      "ok": true,
+      "hrefPresent": true
+    },
+    {
+      "name": "tour-fallback-390: exact birthdate excluded",
+      "ok": true,
+      "birthdateExcluded": true
+    },
+    {
+      "name": "tour-fallback-390: age group included",
+      "ok": true
+    },
+    {
+      "name": "tour-fallback-390: no false confirmation",
+      "ok": true
+    },
+    {
+      "name": "tour-fallback-390: no horizontal overflow",
+      "ok": true,
+      "viewport": 390,
+      "scrollWidth": 390,
+      "offenders": [
+        {
+          "tag": "SPAN",
+          "className": "page-hero-ring"
+        }
+      ]
+    },
+    {
+      "name": "tour-fallback-390: axe serious/critical",
+      "ok": true,
+      "violations": []
+    },
+    {
+      "name": "finder-390: page response",
+      "ok": true,
+      "status": 200
+    },
+    {
+      "name": "finder-390: no horizontal overflow",
+      "ok": true,
+      "viewport": 390,
+      "scrollWidth": 390,
+      "offenders": [
+        {
+          "tag": "SPAN",
+          "className": "page-hero-ring"
+        }
+      ]
+    },
+    {
+      "name": "finder-390: axe serious/critical",
+      "ok": true,
+      "violations": []
+    },
+    {
+      "name": "finder-result-390: result visible",
+      "ok": true,
+      "text": "BOOKS · AGE-GROUP SUGGESTION\nPreschool\n\n3 years old on your desired start date.\n\nPublished age ranges overlap at age 3. The center can confirm the best classroom.\n\nPublished schedule: a minimum of three days per week. Your center will confirm the available days, hours and placement.\n\nBook a tour\nExplore this program\n\nAsk about tuition\n No complete current tuition schedule is published. Explore Child Care Works and Pre-K Counts resources."
+    },
+    {
+      "name": "finder-result-390: no horizontal overflow",
+      "ok": true,
+      "viewport": 390,
+      "scrollWidth": 390,
+      "offenders": [
+        {
+          "tag": "SPAN",
+          "className": "page-hero-ring"
+        }
+      ]
+    },
+    {
+      "name": "finder-result-390: axe serious/critical",
+      "ok": true,
+      "violations": []
+    },
+    {
+      "name": "home-1440: page response",
+      "ok": true,
+      "status": 200
+    },
+    {
+      "name": "home-1440: no horizontal overflow",
+      "ok": true,
+      "viewport": 1440,
+      "scrollWidth": 1440,
+      "offenders": []
+    },
+    {
+      "name": "home-1440: axe serious/critical",
+      "ok": true,
+      "violations": []
+    },
+    {
+      "name": "location-1440: page response",
+      "ok": true,
+      "status": 200
+    },
+    {
+      "name": "location-1440: no horizontal overflow",
+      "ok": true,
+      "viewport": 1440,
+      "scrollWidth": 1440,
+      "offenders": []
+    },
+    {
+      "name": "location-1440: axe serious/critical",
+      "ok": true,
+      "violations": []
+    },
+    {
+      "name": "program-1440: page response",
+      "ok": true,
+      "status": 200
+    },
+    {
+      "name": "program-1440: no horizontal overflow",
+      "ok": true,
+      "viewport": 1440,
+      "scrollWidth": 1440,
+      "offenders": []
+    },
+    {
+      "name": "program-1440: axe serious/critical",
+      "ok": true,
+      "violations": []
+    },
+    {
+      "name": "tour-1440: page response",
+      "ok": true,
+      "status": 200
+    },
+    {
+      "name": "tour-1440: no horizontal overflow",
+      "ok": true,
+      "viewport": 1440,
+      "scrollWidth": 1440,
+      "offenders": [
+        {
+          "tag": "SPAN",
+          "className": "page-hero-ring"
+        }
+      ]
+    },
+    {
+      "name": "tour-1440: axe serious/critical",
+      "ok": true,
+      "violations": []
+    },
+    {
+      "name": "tour-step2-1440: visible",
+      "ok": true
+    },
+    {
+      "name": "tour-step2-1440: no horizontal overflow",
+      "ok": true,
+      "viewport": 1440,
+      "scrollWidth": 1440,
+      "offenders": [
+        {
+          "tag": "SPAN",
+          "className": "page-hero-ring"
+        }
+      ]
+    },
+    {
+      "name": "tour-step2-1440: axe serious/critical",
+      "ok": true,
+      "violations": []
+    },
+    {
+      "name": "tour-fallback-1440: prepared state visible",
+      "ok": true
+    },
+    {
+      "name": "tour-fallback-1440: email link",
+      "ok": true,
+      "hrefPresent": true
+    },
+    {
+      "name": "tour-fallback-1440: exact birthdate excluded",
+      "ok": true,
+      "birthdateExcluded": true
+    },
+    {
+      "name": "tour-fallback-1440: age group included",
+      "ok": true
+    },
+    {
+      "name": "tour-fallback-1440: no false confirmation",
+      "ok": true
+    },
+    {
+      "name": "tour-fallback-1440: no horizontal overflow",
+      "ok": true,
+      "viewport": 1440,
+      "scrollWidth": 1440,
+      "offenders": [
+        {
+          "tag": "SPAN",
+          "className": "page-hero-ring"
+        }
+      ]
+    },
+    {
+      "name": "tour-fallback-1440: axe serious/critical",
+      "ok": true,
+      "violations": []
+    },
+    {
+      "name": "finder-1440: page response",
+      "ok": true,
+      "status": 200
+    },
+    {
+      "name": "finder-1440: no horizontal overflow",
+      "ok": true,
+      "viewport": 1440,
+      "scrollWidth": 1440,
+      "offenders": [
+        {
+          "tag": "SPAN",
+          "className": "page-hero-ring"
+        }
+      ]
+    },
+    {
+      "name": "finder-1440: axe serious/critical",
+      "ok": true,
+      "violations": []
+    },
+    {
+      "name": "finder-result-1440: result visible",
+      "ok": true,
+      "text": "BOOKS · AGE-GROUP SUGGESTION\nPreschool\n\n3 years old on your desired start date.\n\nPublished age ranges overlap at age 3. The center can confirm the best classroom.\n\nPublished schedule: a minimum of three days per week. Your center will confirm the available days, hours and placement.\n\nBook a tour\nExplore this program\n\nAsk about tuition\n No complete current tuition schedule is published. Explore Child Care Works and Pre-K Counts resources."
+    },
+    {
+      "name": "finder-result-1440: no horizontal overflow",
+      "ok": true,
+      "viewport": 1440,
+      "scrollWidth": 1440,
+      "offenders": [
+        {
+          "tag": "SPAN",
+          "className": "page-hero-ring"
+        }
+      ]
+    },
+    {
+      "name": "finder-result-1440: axe serious/critical",
+      "ok": true,
+      "violations": []
+    },
+    {
+      "name": "/classroom-finder/: birthdate limit follows visitor date",
+      "ok": true,
+      "actual": "2027-10-30",
+      "expected": "2027-10-30"
+    },
+    {
+      "name": "/classroom-finder/: start date limit follows visitor date",
+      "ok": true,
+      "actual": "2027-10-30",
+      "expected": "2027-10-30"
+    },
+    {
+      "name": "/book-a-tour/: birthdate limit follows visitor date",
+      "ok": true,
+      "actual": "2027-10-30",
+      "expected": "2027-10-30"
+    },
+    {
+      "name": "/book-a-tour/: start date limit follows visitor date",
+      "ok": true,
+      "actual": "2027-10-30",
+      "expected": "2027-10-30"
+    }
+  ],
+  "errors": [],
+  "links": [
+    {
+      "url": "http://127.0.0.1:42081/",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "http://127.0.0.1:42081/about/",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "http://127.0.0.1:42081/accessibility/",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "http://127.0.0.1:42081/book-a-tour/",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "http://127.0.0.1:42081/book-a-tour/?location=imperial",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "http://127.0.0.1:42081/book-a-tour/?location=southpointe",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "http://127.0.0.1:42081/book-a-tour/?program=preschool",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "http://127.0.0.1:42081/classroom-finder/",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "http://127.0.0.1:42081/contact/",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "http://127.0.0.1:42081/faq/",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "http://127.0.0.1:42081/locations/",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "http://127.0.0.1:42081/locations/canonsburg/",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "http://127.0.0.1:42081/locations/cranberry/",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "http://127.0.0.1:42081/locations/imperial/",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "http://127.0.0.1:42081/locations/southpointe/",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "http://127.0.0.1:42081/parent-resources/",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "http://127.0.0.1:42081/privacy/",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "http://127.0.0.1:42081/programs/",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "http://127.0.0.1:42081/programs/infants/",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "http://127.0.0.1:42081/programs/older-toddlers/",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "http://127.0.0.1:42081/programs/preschool/",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "http://127.0.0.1:42081/programs/school-age/",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "http://127.0.0.1:42081/programs/young-toddlers/",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "http://127.0.0.1:42081/safety/",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "http://127.0.0.1:42081/tuition/",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "http://127.0.0.1:42081/why-us/",
+      "status": 200,
+      "ok": true
+    }
+  ],
+  "finishedAt": "2026-10-30T15:30:25.268Z",
+  "failures": [],
+  "ok": true
+}

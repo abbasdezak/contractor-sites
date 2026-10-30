@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" role="img" aria-labelledby="title">
+  <title id="title">A friendly bear holding an open book</title>
+  <circle cx="160" cy="160" r="149" fill="#edf1e6"/>
+  <path d="M47 250c28 18 64 25 113 25s85-7 113-25" fill="none" stroke="#d4b878" stroke-linecap="round" stroke-width="4"/>
+  <circle cx="100" cy="86" r="30" fill="#9b774c"/>
+  <circle cx="220" cy="86" r="30" fill="#9b774c"/>
+  <circle cx="100" cy="86" r="15" fill="#e4bf82"/>
+  <circle cx="220" cy="86" r="15" fill="#e4bf82"/>
+  <ellipse cx="160" cy="220" rx="76" ry="67" fill="#9b774c"/>
+  <ellipse cx="160" cy="122" rx="81" ry="70" fill="#ad895c"/>
+  <ellipse cx="160" cy="143" rx="35" ry="25" fill="#f3e4c7"/>
+  <circle cx="130" cy="117" r="5" fill="#34483a"/>
+  <circle cx="190" cy="117" r="5" fill="#34483a"/>
+  <path d="M152 137q8-9 16 0-1 8-8 8t-8-8Z" fill="#34483a"/>
+  <path d="M160 146v7m-12 1q12 11 24 0" fill="none" stroke="#34483a" stroke-linecap="round" stroke-width="3"/>
+  <path d="M66 204q45-13 94 9v65q-50-23-94-8Z" fill="#faf4e4" stroke="#617a61" stroke-linejoin="round" stroke-width="5"/>
+  <path d="M254 204q-45-13-94 9v65q50-23 94-8Z" fill="#f5e6c4" stroke="#617a61" stroke-linejoin="round" stroke-width="5"/>
+  <path d="M160 213v65M83 224q27-5 59 7m-59 7q27-5 59 7m95-21q-27-5-59 7m59 7q-27-5-59 7" fill="none" stroke="#b7c6aa" stroke-linecap="round" stroke-width="3"/>
+  <ellipse cx="74" cy="253" rx="21" ry="15" fill="#ad895c" transform="rotate(20 74 253)"/>
+  <ellipse cx="246" cy="253" rx="21" ry="15" fill="#ad895c" transform="rotate(-20 246 253)"/>
+</svg>

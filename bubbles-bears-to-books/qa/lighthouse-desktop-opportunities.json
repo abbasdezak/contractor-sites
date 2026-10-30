@@ -1,0 +1,30 @@
+[
+  {
+    "id": "largest-contentful-paint",
+    "title": "Largest Contentful Paint",
+    "score": 0.99,
+    "description": "0.7 s"
+  },
+  {
+    "id": "unused-javascript",
+    "title": "Reduce unused JavaScript",
+    "score": 0,
+    "description": "Est savings of 55 KiB"
+  },
+  {
+    "id": "legacy-javascript-insight",
+    "title": "Legacy JavaScript",
+    "score": 0,
+    "description": "Est savings of 14 KiB"
+  },
+  {
+    "id": "network-dependency-tree-insight",
+    "title": "Network dependency tree",
+    "score": 0
+  },
+  {
+    "id": "render-blocking-insight",
+    "title": "Render-blocking requests",
+    "score": 0.5
+  }
+]
