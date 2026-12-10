@@ -1,0 +1,16 @@
+[
+  {
+    "lead_id": "lead_OjYacAHPudvQgDQzrzokk7iY0tjzdqOu3sYshkArrhA",
+    "lead_name": "Bach Electric LLC",
+    "city": "East Lansing",
+    "region": "MI",
+    "niche": "Electrician",
+    "owner_or_contact_name": "Bryan",
+    "name_basis": "review_mentions_owner",
+    "website": "https://www.bachelectric.net/",
+    "status": "Potential",
+    "result": "written",
+    "error": "",
+    "script": "CALL SCRIPT (10 Dec 2026)\nOPENER: Hi, is this Bryan? Bryan, it's Abbas with Mondaly, I'll be quick. I was just looking at Bach Electric online.\nHOOK: You're at 4.9 stars from 54 reviews and one customer says you \"truly went above and beyond\", but bachelectric.net is showing a Yext placeholder message nine times and there's no phone number or quote form on the homepage, so people clicking through from Google can't actually reach you.\nASK: Are you the one who looks after the website, or should I be speaking with someone else?\nIF NOT BRYAN: No problem. Is Bryan around, or when's the best time to catch him?\nNOTES: Owner name from a Google review (\"Bryan, the owner of Bach Electric...\"). East Lansing, MI. Eastern time, 5h behind UK."
+  }
+]
